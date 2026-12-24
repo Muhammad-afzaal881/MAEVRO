@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Local backend URL
   // Change this URL after deploying your backend.
-  const MAEVRO_API_URL = "http://localhost:5000";
+  const MAEVRO_API_URL = "https://maevro-eta.vercel.app/";
 
   // Chat elements
   const chatPanel = document.getElementById("maevroChat");
